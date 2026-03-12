@@ -1,0 +1,80 @@
+C:\Users\Sivaraj>cd..
+
+C:\Users>cd..
+
+C:\>cdrr
+'cdrr' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\>cd rr
+
+C:\rr>git init
+Initialized empty Git repository in C:/rr/.git/
+
+C:\rr>git add .
+
+C:\rr>git commit -m "first commit"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Sivaraj@LAPTOP-4BGFD84U.(none)')
+
+C:\rr>gti config --global user.email "sivarajm0611@gmail.com"
+'gti' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\rr>git config --global user.email "sivarajm0611@gmail.com"
+
+C:\rr>git config --global user.name"Sivaraj-06"
+
+C:\rr>git config --global user.email "sivarajm0611@gmail.com"
+
+C:\rr>git config --global user.name "Sivaraj-06"
+
+C:\rr>git config --global --list
+user.email=sivarajm0611@gmail.com
+user.name=Sivaraj-06
+
+C:\rr>git add .
+
+C:\rr>git commit -m "first commit"
+[master (root-commit) b394ccc] first commit
+ 11 files changed, 185 insertions(+)
+ create mode 100644 deployment.yaml
+ create mode 100644 doc_jen.txt
+ create mode 100644 docker.txt
+ create mode 100644 ec2.yml
+ create mode 100644 jenkin.txt
+ create mode 100644 main.tf
+ create mode 100644 pom (1).xml
+ create mode 100644 pom.xml
+ create mode 100644 provide.tf
+ create mode 100644 s3.tf
+ create mode 100644 service.yaml
+
+C:\rr>git remote add origin https://github.com/Sivaraj-06/hai.git
+
+C:\rr>git branch -M main
+
+C:\rr>git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 13, done.
+Counting objects: 100% (13/13), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (12/12), done.
+Writing objects: 100% (13/13), 2.36 KiB | 806.00 KiB/s, done.
+Total 13 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Sivaraj-06/hai.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+C:\rr>
